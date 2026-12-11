@@ -14,7 +14,7 @@ Add a Markdown file under `_posts/` named `YYYY-MM-DD-your-title.md`. Start it w
 ---
 layout: post
 title: "Your post title"
-date: YYYY-MM-DD HH:MM:SS -0800
+date: YYYY-MM-DD
 ---
 ```
 

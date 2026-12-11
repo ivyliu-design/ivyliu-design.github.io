@@ -3,7 +3,6 @@ description: "Thoughts, ideas, and things I'm learning."
 url: "https://ivyliu-design.github.io"
 baseurl: ""
 
-remote_theme: null
 theme: minima
 plugins:
   - jekyll-feed
@@ -11,4 +10,4 @@ plugins:
 header_pages:
   - about.md
 show_excerpts: true
-permalink: /:categories/:year/:month/:day/:title/
+permalink: /:year/:month/:day/:title/
